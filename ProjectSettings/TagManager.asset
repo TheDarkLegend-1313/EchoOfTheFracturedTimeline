@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - grounded
+  - Ground
+  - Echo
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Ground
+  - Water
+  - UI
+  - Player
+  - 'Interactable '
+  - Enemy
+  - Echo
+  - GhostLayer
+  - Door
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Background-far
+    uniqueID: 3592874087
+    locked: 0
+  - name: Background-mid
+    uniqueID: 818649063
+    locked: 0
+  - name: Environment
+    uniqueID: 1761985125
+    locked: 0
+  - name: Player
+    uniqueID: 256922641
+    locked: 0
+  - name: Foreground
+    uniqueID: 2771592689
+    locked: 0
+  - name: UI
+    uniqueID: 2180094451
+    locked: 0
+  m_RenderingLayers:
+  - Default

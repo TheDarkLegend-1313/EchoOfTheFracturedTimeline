@@ -1,0 +1,121 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Echo Timeline Proj\\Echo Timeline\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0E917113-BEC8-31D5-DE94-CA72E54AF134}|Assembly-CSharp.csproj|c:\\echo timeline proj\\echo timeline\\assets\\1.scripts\\environments\\pressureplate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E917113-BEC8-31D5-DE94-CA72E54AF134}|Assembly-CSharp.csproj|solutionrelative:assets\\1.scripts\\environments\\pressureplate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E917113-BEC8-31D5-DE94-CA72E54AF134}|Assembly-CSharp.csproj|c:\\echo timeline proj\\echo timeline\\assets\\1.scripts\\environments\\door.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E917113-BEC8-31D5-DE94-CA72E54AF134}|Assembly-CSharp.csproj|solutionrelative:assets\\1.scripts\\environments\\door.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E917113-BEC8-31D5-DE94-CA72E54AF134}|Assembly-CSharp.csproj|C:\\Echo Timeline Proj\\Echo Timeline\\assets\\1.scripts\\echo\\echoreplay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E917113-BEC8-31D5-DE94-CA72E54AF134}|Assembly-CSharp.csproj|solutionrelative:assets\\1.scripts\\echo\\echoreplay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E917113-BEC8-31D5-DE94-CA72E54AF134}|Assembly-CSharp.csproj|c:\\echo timeline proj\\echo timeline\\assets\\1.scripts\\player\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E917113-BEC8-31D5-DE94-CA72E54AF134}|Assembly-CSharp.csproj|solutionrelative:assets\\1.scripts\\player\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E917113-BEC8-31D5-DE94-CA72E54AF134}|Assembly-CSharp.csproj|C:\\Echo Timeline Proj\\Echo Timeline\\assets\\1.scripts\\echo\\playerframedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E917113-BEC8-31D5-DE94-CA72E54AF134}|Assembly-CSharp.csproj|solutionrelative:assets\\1.scripts\\echo\\playerframedata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0E917113-BEC8-31D5-DE94-CA72E54AF134}|Assembly-CSharp.csproj|C:\\Echo Timeline Proj\\Echo Timeline\\assets\\1.scripts\\echo\\playerrecorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0E917113-BEC8-31D5-DE94-CA72E54AF134}|Assembly-CSharp.csproj|solutionrelative:assets\\1.scripts\\echo\\playerrecorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PressurePlate.cs",
+              "DocumentMoniker": "C:\\Echo Timeline Proj\\Echo Timeline\\Assets\\1.Scripts\\Environments\\PressurePlate.cs",
+              "RelativeDocumentMoniker": "Assets\\1.Scripts\\Environments\\PressurePlate.cs",
+              "ToolTip": "C:\\Echo Timeline Proj\\Echo Timeline\\Assets\\1.Scripts\\Environments\\PressurePlate.cs",
+              "RelativeToolTip": "Assets\\1.Scripts\\Environments\\PressurePlate.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA5wCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T06:49:05.844Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Door.cs",
+              "DocumentMoniker": "C:\\Echo Timeline Proj\\Echo Timeline\\Assets\\1.Scripts\\Environments\\Door.cs",
+              "RelativeDocumentMoniker": "Assets\\1.Scripts\\Environments\\Door.cs",
+              "ToolTip": "C:\\Echo Timeline Proj\\Echo Timeline\\Assets\\1.Scripts\\Environments\\Door.cs",
+              "RelativeToolTip": "Assets\\1.Scripts\\Environments\\Door.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-19T06:49:38.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EchoReplay.cs",
+              "DocumentMoniker": "C:\\Echo Timeline Proj\\Echo Timeline\\Assets\\1.Scripts\\Echo\\EchoReplay.cs",
+              "RelativeDocumentMoniker": "Assets\\1.Scripts\\Echo\\EchoReplay.cs",
+              "ToolTip": "C:\\Echo Timeline Proj\\Echo Timeline\\Assets\\1.Scripts\\Echo\\EchoReplay.cs",
+              "RelativeToolTip": "Assets\\1.Scripts\\Echo\\EchoReplay.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T05:50:42.622Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PlayerRecorder.cs",
+              "DocumentMoniker": "C:\\Echo Timeline Proj\\Echo Timeline\\Assets\\1.Scripts\\Echo\\PlayerRecorder.cs",
+              "RelativeDocumentMoniker": "Assets\\1.Scripts\\Echo\\PlayerRecorder.cs",
+              "ToolTip": "C:\\Echo Timeline Proj\\Echo Timeline\\Assets\\1.Scripts\\Echo\\PlayerRecorder.cs",
+              "RelativeToolTip": "Assets\\1.Scripts\\Echo\\PlayerRecorder.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowD0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T05:43:02.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PlayerFrameData.cs",
+              "DocumentMoniker": "C:\\Echo Timeline Proj\\Echo Timeline\\Assets\\1.Scripts\\Echo\\PlayerFrameData.cs",
+              "RelativeDocumentMoniker": "Assets\\1.Scripts\\Echo\\PlayerFrameData.cs",
+              "ToolTip": "C:\\Echo Timeline Proj\\Echo Timeline\\Assets\\1.Scripts\\Echo\\PlayerFrameData.cs",
+              "RelativeToolTip": "Assets\\1.Scripts\\Echo\\PlayerFrameData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-17T05:41:49.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PlayerController.cs",
+              "DocumentMoniker": "C:\\Echo Timeline Proj\\Echo Timeline\\Assets\\1.Scripts\\Player\\PlayerController.cs",
+              "RelativeDocumentMoniker": "Assets\\1.Scripts\\Player\\PlayerController.cs",
+              "ToolTip": "C:\\Echo Timeline Proj\\Echo Timeline\\Assets\\1.Scripts\\Player\\PlayerController.cs",
+              "RelativeToolTip": "Assets\\1.Scripts\\Player\\PlayerController.cs",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAIwBQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T08:18:50.848Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
